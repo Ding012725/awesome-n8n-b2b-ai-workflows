@@ -14,7 +14,7 @@ Skip 40+ hours of node debugging and launch revenue-generating AI automations in
 ## ⚡ Get the Complete Import-Ready `.json` Bundle + Agency ROI Tracker
 Download the full ZIP bundle containing all **5 clean `.json` blueprints**, a **Sample Leads CSV template**, and the **Weekly Hours-Saved ROI Dashboard (`.xlsx`)**:
 
-👉 **[Download Complete n8n Blueprints Bundle on Gumroad](https://bitcmonk.ghttps://umroad.com/yhnveq)**
+👉 **[Download Complete n8n Blueprints Bundle on Gumroad](https://gumroad.comyhnveq)**
 
 ---
 *Tags: `n8n`, `n8n-workflows`, `ai-automation`, `cold-email`, `lead-generation`, `openai`, `no-code`*
